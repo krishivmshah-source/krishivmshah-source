@@ -1,4 +1,4 @@
-### Krishiv Shah
+### KS
 
 Systems and infrastructure software in Rust and Python. Mostly interested in storage internals, quantized local inference, network protocols, and low-latency execution engines.
 
